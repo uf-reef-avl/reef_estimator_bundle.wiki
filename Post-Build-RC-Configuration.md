@@ -16,18 +16,18 @@
 1. Connect the battery but ensure power to the motors is turned off.
    1. Should be powering the flight controller and not motors.
 1. Open four windows in terminator.
-1. Execute sudo apt-get install ros-kinetic-rosflight*.
+1. Execute `sudo apt-get install ros-kinetic-rosflight*`.
    1. This obtains all the packages needed for the drone.
 1. Enter password when prompted.
-1. Execute roscore (execute in its own window).
-1. Execute rosrun rosflight rosflight_io (execute in its own window).
+1. Execute `roscore` (execute in its own window).
+1. Execute `rosrun rosflight rosflight_io` (execute in its own window).
    1. Make sure rosflight shows that RC override is active and all parameters received.
    1. May show a few error lines, these are okay as long as the above is displayed.
-1. Execute rosservice call /calibrate_imu.
+1. Execute `rosservice call /calibrate_imu`.
    1. Should return true.
-1. Execute rosservice call /param_write.
-1. Execute rosservice call /param_set MIXER 0.
-1. Execute rosservice call /param_set ARM_SPIN_MOTORS 0.
+1. Execute `rosservice call /param_write`.
+1. Execute `rosservice call /param_set MIXER 0`.
+1. Execute `rosservice call /param_set ARM_SPIN_MOTORS 0`.
 1. Arm the autopilot.
    1. Left joystick on RC transmitter to bottom right and hold.
    1. Check that the value returns as “autopilot armed”.
@@ -35,11 +35,11 @@
 1. Plug in the battery to the motors - there should be a sound.
 1. On RC transmitter bring the throttle all the way down - there should be a different sound.
 1. Disarm the autopilot.
-1. Execute rosservice call /param_set ARM_SPIN_MOTORS 1.
-1. Execute rosservice call /param_set MIXER #.
+1. Execute `rosservice call /param_set ARM_SPIN_MOTORS 1`.
+1. Execute `rosservice call /param_set MIXER #`.
    1. 7 for the hexrotors and 2 for the quadrotors.
    1.If Mixer number is still unknown, use this link http://docs.rosflight.org/en/latest/user-guide/hardware-setup/
-1. Execute rosservice call /param_write.
+1. Execute `rosservice call /param_write`.
 1. Unplug and replug the battery pack. Arm the autopilot.
 1. Gently caress each motor to ensure they are spinning in the correct direction.
 
@@ -48,7 +48,7 @@
 #### Viewing and Adjusting RC Endpoint Values
 * Can be a fix to an inability to arm the RC.
 * Can be used to double check that the RC transmitter produces roll, pitch, yaw, and             throttle values in keeping with expectation.
-* To see RC motor control values, execute rostopic echo /rc_raw
+* To see RC motor control values, execute `rostopic echo /rc_raw`.
    * RC values should always fall between 1000 and 2000. To arm, throttle should be at 1000 and yaw at 2000. If the values are slightly out of bounds, they can be adjusted to get within bounds. 
 
 To adjust:
@@ -80,7 +80,6 @@ To adjust:
 1. Use the right-hand buttons to move back and forth between letters.
 1. Highlight the letter you want to change, then use the scroll wheel to scroll through the alphabet until you get the letter you want.
 1. After the name reads as desired, press end twice.
-
 
 
 
