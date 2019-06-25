@@ -18,9 +18,11 @@ A good connection is indicated by a blue light:
 * Called "binding the RC".
 * Ensure the firmware is loaded onto flight controller before beginning. If it is not, reference this link http://docs.rosflight.org/en/latest/user-guide/autopilot-setup/
 
+1. Ensure RC adapter is connected to flight controller and is connected to the correct pins according to the hardware diagram.
 1. Power on the flight controller via a battery and connect it to the computer via MicroUSB.
    1. The RC adapter should blink red and green when not binded.
 1. Unplug the RC adapter from the flight controller.
+1. Make sure that the RC controller you wish to bind is turned on. Make sure any other controllers are off to ensure you are binding to the desired controller.
 1. Press and hold the small link button (will need a pen, tweezers, or something similar) while reconnecting the wires to the flight controller.
    1. Light goes to solid green when it is receiving a signal.
 
