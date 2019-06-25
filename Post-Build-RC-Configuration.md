@@ -36,8 +36,8 @@
 1. On RC transmitter bring the throttle all the way down - there should be a different sound.
 1. Disarm the autopilot.
 1. Execute `rosservice call /param_set ARM_SPIN_MOTORS 1`.
-1. Execute `rosservice call /param_set MIXER #`.
-   1. 7 for the hexrotors and 2 for the quadrotors.
+1. Execute `rosservice call /param_set MIXER (Enter mixer number here)`.
+   1. Mixer number is `7` for the hexrotors and `2` for the quadrotors.
    1.If Mixer number is still unknown, use this link http://docs.rosflight.org/en/latest/user-guide/hardware-setup/
 1. Execute `rosservice call /param_write`.
 1. Unplug and replug the battery pack. Arm the autopilot.
