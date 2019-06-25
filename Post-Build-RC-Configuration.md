@@ -19,6 +19,7 @@ A good connection is indicated by a blue light:
 * Ensure the firmware is loaded onto flight controller before beginning. If it is not, reference this link http://docs.rosflight.org/en/latest/user-guide/autopilot-setup/
 
 1. Ensure RC adapter is connected to flight controller and is connected to the correct pins according to the hardware diagram.
+![Hardware Wiring Diagram](https://github.com/uf-reef-avl/reef_estimator_bundle/blob/master/docs/imgs/Wiring_Diagram.png)
 1. Power on the flight controller via a battery and connect it to the computer via MicroUSB.
    1. The RC adapter should blink red and green when not binded.
 1. Unplug the RC adapter from the flight controller.
