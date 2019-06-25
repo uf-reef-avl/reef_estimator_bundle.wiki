@@ -7,7 +7,11 @@ Videos of what the CleanFlight screen should look like are found here:
 * https://youtu.be/wYQMh8PzO4Y
 * https://youtu.be/3hDq4sa9oHQ
 
+Here is a picture showing how the boot pin is to be shorted prior to connecting the flight controller to you rcomputer to flash it: 
+![Shorting the boot pins prior to connecting micro USB.](https://github.com/uf-reef-avl/reef_estimator_bundle/blob/master/docs/imgs/boot_pin_no_usb.jpg)
 
+A good connection is indicated by a blue light:
+![](https://raw.githubusercontent.com/uf-reef-avl/reef_estimator_bundle/master/docs/imgs/boot_pin_usb.jpg.jpg)
 
 # RC Configuration
 
