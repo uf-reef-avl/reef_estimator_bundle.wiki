@@ -7,7 +7,7 @@ Videos of what the CleanFlight screen should look like are found here:
 * https://youtu.be/wYQMh8PzO4Y
 * https://youtu.be/3hDq4sa9oHQ
 
-![Photo of shorting boot pins before connecting micro usb](https://drive.google.com/open?id=1Y6c6esBdmZ6jja2qljAoMRc1nbfKKfTQ)
+
 
 # RC Configuration
 
