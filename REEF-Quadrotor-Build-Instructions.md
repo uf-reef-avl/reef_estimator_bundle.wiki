@@ -5,31 +5,31 @@ Gather and purchase materials:
 
 | Item | Link | Cost/Unit | Qty | Total Cost |
 |------|------|-----------|-----|------------|
-|S500 Quadrotor frame|https://www.amazon.com/Readytosky-Quadcopter-Stretch-Version-Landing/dp/B01N0AX1MZ/ref=sr_1_2?ie=UTF8&qid=1532122634&sr=8-2&keywords=S500&dpID=41MXV6qMbHL&preST=_SX300_QL70_&dpSrc=srch|$46.99|1|$46.99|
-|Landing gear skid|https://www.amazon.com/Foxnovo-Universal-Landing-Multirotor-Quadcopter/dp/B00S5Z3WHU|$7.69|1|$7.69|
+|S500 Quadrotor frame|[Amazon](https://www.amazon.com/Readytosky-Quadcopter-Stretch-Version-Landing/dp/B01N0AX1MZ/ref=sr_1_2?ie=UTF8&qid=1532122634&sr=8-2&keywords=S500&dpID=41MXV6qMbHL&preST=_SX300_QL70_&dpSrc=srch)|$46.99|1|$46.99|
+|Landing gear skid|[Amazon](https://www.amazon.com/Foxnovo-Universal-Landing-Multirotor-Quadcopter/dp/B00S5Z3WHU)|$7.69|1|$7.69|
 |Intel NUK microcomputer + RAM + SSD or equivalent||$656.75|1|$656.75|
-|Vibration Absorption Sheet|https://www.amazon.com/Kyosho-Z8006-Vibration-Absorption-Sheet/dp/B002U2GS2K/ref=sr_1_1?ie=UTF8&qid=1490068378&sr=8-1&keywords=kyosho+zeal|$14.99|1|$14.99|
-|30A Electronic speed controllers (ESCs)|https://www.amazon.com/RC-Brushless-Electric-Controller-bullet/dp/B071GRSFBD/ref=sr_1_4?s=toys-and-games&ie=UTF8&qid=1527000084&sr=1-4&keywords=30a+esc+brushless&dpID=416gs4h-AnL&preST=_SX300_QL70_&dpSrc=srch|$15.99|4|$63.96|
-|780KV Motors|http://www.buddyrc.com/t-motor-mn3110-15-kv780-brushless-motor.html|$43.30|4|$173.20|
-|CW propeller adapters|https://dronesvision.net/tiger-motor-t-motor-pa024-m6-ccw-prop-adapter-set-for-u3-u5/|$10.85|2|$21.70|
-|CCW 11x4.7 Propellers|https://www.apcprop.com/product/11x4-7sfp/|$3.52|2|$7.04|
-|CW 11x4.7 Propellers|https://www.apcprop.com/product/11x4-7sf/|$3.52|2|$7.04|
-|Motor bullet connectors|https://www.amazon.com/yueton-30Pairs-Female-Connector-Replacements/dp/B013QKSB3S/ref=pd_bxgy_21_2?_encoding=UTF8&pd_rd_i=B013QKSB3S&pd_rd_r=FGF6S08SMXKGEEBMP17V&pd_rd_w=oAdgP&pd_rd_wg=8cBkk&psc=1&refRID=FGF6S08SMXKGEEBMP17V|$7.99|1|$7.99|
-|Astra Pro RGBD camera (or equivalent)|http://shop-orbbec3d-com.3dcartstores.com/Astra-Pro_p_35.html|$149.99|1|$149.99|
-|MaxBotix MB1242 Sonar|https://www.maxbotix.com/Ultrasonic_Sensors/MB1242.htm|$39.95|1|$39.95|
-|4-pin sonar wire|https://www.amazon.com/Wangdd-Jumper-Cables-Arduino-breadboard/dp/B01G8KHF2G/ref=sr_1_3?ie=UTF8&qid=1534204551&sr=8-3&keywords=4+pin+female+wire|$7.25|1|$7.25|
-|5V/5A UBEC for flight controller|https://hobbyking.com/en_us/hobbykingtm-hku5-5v-5a-ubec.html|$6.40|1|$6.40|
-|1’ Micro USB cable|https://www.amazon.com/iSeekerKit-Braided-Charging-External-Battery/dp/B01HGHV98G/ref=sr_1_3?ie=UTF8&qid=1534213134&sr=8-3&keywords=1+foot+micro+usb+cable|$7.99|1|$7.99|
-|XT60 connector w/pigtail|https://www.amazon.com/Padarsey-Connector-Female-Housing-Silicon/dp/B077TQ8D4M/ref=sr_1_2_sspa|$5.99|1|$5.99|
-|5-40V Boost converter for microcomputer|https://www.amazon.com/dp/B00C4QVTNU/|$10.87|1|$10.87|
-|DC Barrel jack with pigtail for microcomputer|https://www.amazon.com/dp/B016IGA60S/|$15.00|1|$15.00|
-|Lumenier 6600mAh 4S LiPo battery|https://globerc.com/product/lumenier-6600mah-4s-35c-lipo-battery|$85.99|1|$85.99|
-|Battery straps|https://www.amazon.com/dp/B019QXU380|$7.99|1|$7.99|
-|Heat shrink kit|https://www.amazon.com/Shrink-Tubing-Black-532pcs-innhom/dp/B075WR9FVL/ref=sr_1_4?ie=UTF8&qid=1534208444&sr=8-4&keywords=heat+shrink|$7.99|1|$7.99|
-|Electrical tape|https://www.amazon.com/Scotch-Super-Vinyl-Electrical-Tape/dp/B00004WCCL/ref=sr_1_5?s=industrial&ie=UTF8&qid=1534212370&sr=1-5&keywords=electrical+tape|$3.98|1|$3.98|
-|18AWG Hook up wire|https://www.amazon.com/CBAZYTM-20AWG-Hardwire-Extension-26-2ft/dp/B0721MJ79Y/ref=sr_1_1_sspa?ie=UTF8&qid=1534209126&sr=8-1-spons&keywords=wire&th=1|$9.55|1|$9.55|
-|VELCRO strips|https://www.amazon.com/VELCRO-Brand-Fasteners-Perfect-General/dp/B000TGSPV6/ref=sr_1_3?ie=UTF8&qid=1534209356&sr=8-3&keywords=velcro|$2.98|1|$2.98|
-|Foam mounting tape|https://www.amazon.com/Mounting-Gaffer-Powers-Double-1-inch/dp/B01LXJGLMC/ref=sr_1_7?s=industrial&ie=UTF8&qid=1534212684&sr=1-7&keywords=double+sided+foam+tape|$11.88|1|$11.88|
+|Vibration Absorption Sheet|[Amazon](https://www.amazon.com/Kyosho-Z8006-Vibration-Absorption-Sheet/dp/B002U2GS2K/ref=sr_1_1?ie=UTF8&qid=1490068378&sr=8-1&keywords=kyosho+zeal)|$14.99|1|$14.99|
+|30A Electronic speed controllers (ESCs)|[Amazon](https://www.amazon.com/RC-Brushless-Electric-Controller-bullet/dp/B071GRSFBD/ref=sr_1_4?s=toys-and-games&ie=UTF8&qid=1527000084&sr=1-4&keywords=30a+esc+brushless&dpID=416gs4h-AnL&preST=_SX300_QL70_&dpSrc=srch)|$15.99|4|$63.96|
+|780KV Motors|[Buddy RC](http://www.buddyrc.com/t-motor-mn3110-15-kv780-brushless-motor.html)|$43.30|4|$173.20|
+|CW propeller adapters|[Drone Vision](https://dronesvision.net/tiger-motor-t-motor-pa024-m6-ccw-prop-adapter-set-for-u3-u5/)|$10.85|2|$21.70|
+|CCW 11x4.7 Propellers|[APC Prop](https://www.apcprop.com/product/11x4-7sfp/)|$3.52|2|$7.04|
+|CW 11x4.7 Propellers|[APC Prop](https://www.apcprop.com/product/11x4-7sf/)|$3.52|2|$7.04|
+|Motor bullet connectors|[Amazon](https://www.amazon.com/yueton-30Pairs-Female-Connector-Replacements/dp/B013QKSB3S/ref=pd_bxgy_21_2?_encoding=UTF8&pd_rd_i=B013QKSB3S&pd_rd_r=FGF6S08SMXKGEEBMP17V&pd_rd_w=oAdgP&pd_rd_wg=8cBkk&psc=1&refRID=FGF6S08SMXKGEEBMP17V)|$7.99|1|$7.99|
+|Astra Pro RGBD camera (or equivalent)|[ORBBEC](http://shop-orbbec3d-com.3dcartstores.com/Astra-Pro_p_35.html)|$149.99|1|$149.99|
+|MaxBotix MB1242 Sonar|[Maxbotix](https://www.maxbotix.com/Ultrasonic_Sensors/MB1242.htm)|$39.95|1|$39.95|
+|4-pin sonar wire|[Amazon](https://www.amazon.com/Wangdd-Jumper-Cables-Arduino-breadboard/dp/B01G8KHF2G/ref=sr_1_3?ie=UTF8&qid=1534204551&sr=8-3&keywords=4+pin+female+wire)|$7.25|1|$7.25|
+|5V/5A UBEC for flight controller|[Hobby King](https://hobbyking.com/en_us/hobbykingtm-hku5-5v-5a-ubec.html)|$6.40|1|$6.40|
+|1’ Micro USB cable|[Amazon](https://www.amazon.com/iSeekerKit-Braided-Charging-External-Battery/dp/B01HGHV98G/ref=sr_1_3?ie=UTF8&qid=1534213134&sr=8-3&keywords=1+foot+micro+usb+cable)|$7.99|1|$7.99|
+|XT60 connector w/pigtail|[Amazon](https://www.amazon.com/Padarsey-Connector-Female-Housing-Silicon/dp/B077TQ8D4M/ref=sr_1_2_sspa)|$5.99|1|$5.99|
+|5-40V Boost converter for microcomputer|[Amazon](https://www.amazon.com/dp/B00C4QVTNU/)|$10.87|1|$10.87|
+|DC Barrel jack with pigtail for microcomputer|[Amazon](https://www.amazon.com/dp/B016IGA60S/)|$15.00|1|$15.00|
+|Lumenier 6600mAh 4S LiPo battery|[Globe RC](https://globerc.com/product/lumenier-6600mah-4s-35c-lipo-battery)|$85.99|1|$85.99|
+|Battery straps|[Amazon](https://www.amazon.com/dp/B019QXU380)|$7.99|1|$7.99|
+|Heat shrink kit|[Amazon](https://www.amazon.com/Shrink-Tubing-Black-532pcs-innhom/dp/B075WR9FVL/ref=sr_1_4?ie=UTF8&qid=1534208444&sr=8-4&keywords=heat+shrink)|$7.99|1|$7.99|
+|Electrical tape|[Amazon](https://www.amazon.com/Scotch-Super-Vinyl-Electrical-Tape/dp/B00004WCCL/ref=sr_1_5?s=industrial&ie=UTF8&qid=1534212370&sr=1-5&keywords=electrical+tape)|$3.98|1|$3.98|
+|18AWG Hook up wire|[Amazon](https://www.amazon.com/CBAZYTM-20AWG-Hardwire-Extension-26-2ft/dp/B0721MJ79Y/ref=sr_1_1_sspa?ie=UTF8&qid=1534209126&sr=8-1-spons&keywords=wire&th=1)|$9.55|1|$9.55|
+|VELCRO strips|[Amazon](https://www.amazon.com/VELCRO-Brand-Fasteners-Perfect-General/dp/B000TGSPV6/ref=sr_1_3?ie=UTF8&qid=1534209356&sr=8-3&keywords=velcro)|$2.98|1|$2.98|
+|Foam mounting tape|[Amazon](https://www.amazon.com/Mounting-Gaffer-Powers-Double-1-inch/dp/B01LXJGLMC/ref=sr_1_7?s=industrial&ie=UTF8&qid=1534212684&sr=1-7&keywords=double+sided+foam+tape)|$11.88|1|$11.88|
 
 **Total Cost: $1396.15**
 
