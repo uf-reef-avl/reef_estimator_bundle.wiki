@@ -21,9 +21,9 @@ Gather and purchase materials:
 |5V/5A UBEC for flight controller|[Hobby King](https://hobbyking.com/en_us/hobbykingtm-hku5-5v-5a-ubec.html)|$6.40|1|$6.40|
 |1’ Micro USB cable|[Amazon](https://www.amazon.com/iSeekerKit-Braided-Charging-External-Battery/dp/B01HGHV98G/ref=sr_1_3?ie=UTF8&qid=1534213134&sr=8-3&keywords=1+foot+micro+usb+cable)|$7.99|1|$7.99|
 |XT60 connector w/pigtail|[Amazon](https://www.amazon.com/Padarsey-Connector-Female-Housing-Silicon/dp/B077TQ8D4M/ref=sr_1_2_sspa)|$5.99|1|$5.99|
-|5-40V Boost converter for microcomputer|[Amazon](https://www.amazon.com/dp/B00C4QVTNU/)|$10.87|1|$10.87|
+|5-40V Boost converter for microcomputer|[Amazon](https://www.amazon.com/dp/B00RXJJGE2/)|$10.87|1|$11.69|
 |DC Barrel jack with pigtail for microcomputer|[Amazon](https://www.amazon.com/dp/B016IGA60S/)|$15.00|1|$15.00|
-|Lumenier 6600mAh 4S LiPo battery|[Globe RC](https://globerc.com/product/lumenier-6600mah-4s-35c-lipo-battery)|$85.99|1|$85.99|
+|Lumenier 6600mAh 4S LiPo battery|[Globe RC](https://www.getfpv.com/lumenier-6600mah-4s-35c-lipo-battery.html)|$85.99|1|$85.99|
 |Battery straps|[Amazon](https://www.amazon.com/dp/B019QXU380)|$7.99|1|$7.99|
 |Heat shrink kit|[Amazon](https://www.amazon.com/Shrink-Tubing-Black-532pcs-innhom/dp/B075WR9FVL/ref=sr_1_4?ie=UTF8&qid=1534208444&sr=8-4&keywords=heat+shrink)|$7.99|1|$7.99|
 |Electrical tape|[Amazon](https://www.amazon.com/Scotch-Super-Vinyl-Electrical-Tape/dp/B00004WCCL/ref=sr_1_5?s=industrial&ie=UTF8&qid=1534212370&sr=1-5&keywords=electrical+tape)|$3.98|1|$3.98|
