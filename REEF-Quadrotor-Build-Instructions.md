@@ -30,6 +30,7 @@ Gather and purchase materials:
 |18AWG Hook up wire|[Amazon](https://www.amazon.com/CBAZYTM-20AWG-Hardwire-Extension-26-2ft/dp/B0721MJ79Y/ref=sr_1_1_sspa?ie=UTF8&qid=1534209126&sr=8-1-spons&keywords=wire&th=1)|$9.55|1|$9.55|
 |VELCRO strips|[Amazon](https://www.amazon.com/VELCRO-Brand-Fasteners-Perfect-General/dp/B000TGSPV6/ref=sr_1_3?ie=UTF8&qid=1534209356&sr=8-3&keywords=velcro)|$2.98|1|$2.98|
 |Foam mounting tape|[Amazon](https://www.amazon.com/Mounting-Gaffer-Powers-Double-1-inch/dp/B01LXJGLMC/ref=sr_1_7?s=industrial&ie=UTF8&qid=1534212684&sr=1-7&keywords=double+sided+foam+tape)|$11.88|1|$11.88|
+|Carbon Fiber Rod|[McMaster](https://www.mcmaster.com/2153T52)|$14.09|2|$28.18|
 
 **Total Cost: $1396.15**
 
