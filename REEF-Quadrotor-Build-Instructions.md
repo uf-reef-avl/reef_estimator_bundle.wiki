@@ -59,15 +59,15 @@ Gather and purchase materials:
 
 1. Remove female XT60 connectors from all 4 ESCs and solder the power connections to the bottom plate of the S500 frame.
 
-      ![](https://github.com/uf-reef-avl/reef_estimator_bundle/blob/master/docs/imgs/SoldertoPDB)
+      ![Power Distribution Board Soldered](https://www.dropbox.com/s/ay9w6dp3av41rhg/SoldertoPDB.jpg?dl=0)
 
 1. Solder a female XT60 connector directly into the input power holes on the bottom plate.
 
-      ![](https://github.com/uf-reef-avl/reef_estimator_bundle/blob/master/docs/imgs/XT60%20in%20PDB)
+      ![XT60 soldered directly to power holes](https://www.dropbox.com/s/lphvw1oxvf7r3xm/XT60%20in%20PDB?dl=0)
 
 1. With the ESC PWM wires (red, white, and black wire set) pulled through to the center of the bottom plate, attach all 4 legs (top of plate) and landing gear (bottom of plate) with screws through the bottom of the landing gear. 
 
-      ![](https://github.com/uf-reef-avl/reef_estimator_bundle/blob/master/docs/imgs/20190612_114404.jpg) ![](https://github.com/uf-reef-avl/reef_estimator_bundle/blob/master/docs/imgs/20190612_114416.jpg)
+      ![PWM Wire configuration](https://www.dropbox.com/s/uvfsmhqkvfmxhmf/20190612_114404.jpg?dl=0) ![](https://www.dropbox.com/s/fme6xnivpbguavs/20190612_114416.jpg?dl=0)
 
 1. Screw all 4 motors into the frame. Pull the motor wires down through one of the holes in the leg.
 
