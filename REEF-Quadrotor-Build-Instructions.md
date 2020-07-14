@@ -61,7 +61,7 @@ Gather and purchase materials:
 1. Remove female XT60 connectors from all 4 ESCs and solder the power connections to the bottom plate of the S500 frame.
 
       [![Power Distribution Board Soldered](https://www.dropbox.com/s/ay9w6dp3av41rhg/SoldertoPDB.jpg?dl=0)](https://www.dropbox.com/s/ay9w6dp3av41rhg/SoldertoPDB.jpg?dl=0)
-![](https://imgur.com/gallery/q09oMIu)
+
 1. Solder a female XT60 connector directly into the input power holes on the bottom plate.
 
       ![XT60 soldered directly to power holes](https://www.dropbox.com/s/lphvw1oxvf7r3xm/XT60%20in%20PDB?dl=0)
