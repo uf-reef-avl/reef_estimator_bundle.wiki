@@ -53,7 +53,7 @@ Gather and purchase materials:
    1. Screw the other end of the 12” wires into the input side of the boost converter
    1. Screw a pigtail into the output side of the boost converter
 
-      ![](https://www.dropbox.com/s/cdmi6gz47htt3hr/Boost%20Converter%20Configured.jpg?dl=0)
+      [[https://www.dropbox.com/s/cdmi6gz47htt3hr/Boost%20Converter%20Configured.jpg]]
 
 1. _This step may or may not be required depending on if the original leads fit the female connectors of the ESCs._  Remove the original connectors from the leads (cut to approx. 9”) of all four motors and solder the purchased male bullet connectors in their place. Then apply heat shrink all the way over the smooth, cylindrical portion of the connector. 
 
