@@ -53,15 +53,15 @@ Gather and purchase materials:
    1. Screw the other end of the 12” wires into the input side of the boost converter
    1. Screw a pigtail into the output side of the boost converter
 
-      [Boost Converter Configured]:https://www.dropbox.com/s/cdmi6gz47htt3hr/Boost%20Converter%20Configured.jpg?dl=0
+      ![Boost Converter Configured](https://www.dropbox.com/s/cdmi6gz47htt3hr/Boost%20Converter%20Configured.jpg?dl=0)
 
 
 1. _This step may or may not be required depending on if the original leads fit the female connectors of the ESCs._  Remove the original connectors from the leads (cut to approx. 9”) of all four motors and solder the purchased male bullet connectors in their place. Then apply heat shrink all the way over the smooth, cylindrical portion of the connector. 
 
 1. Remove female XT60 connectors from all 4 ESCs and solder the power connections to the bottom plate of the S500 frame.
 
-      ![Power Distribution Board Soldered](https://www.dropbox.com/s/ay9w6dp3av41rhg/SoldertoPDB.jpg?dl=0)
-
+      [![Power Distribution Board Soldered](https://www.dropbox.com/s/ay9w6dp3av41rhg/SoldertoPDB.jpg?dl=0)](https://www.dropbox.com/s/ay9w6dp3av41rhg/SoldertoPDB.jpg?dl=0)
+![](https://imgur.com/gallery/q09oMIu)
 1. Solder a female XT60 connector directly into the input power holes on the bottom plate.
 
       ![XT60 soldered directly to power holes](https://www.dropbox.com/s/lphvw1oxvf7r3xm/XT60%20in%20PDB?dl=0)
