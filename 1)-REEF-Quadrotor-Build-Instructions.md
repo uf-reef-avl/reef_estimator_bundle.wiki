@@ -33,7 +33,7 @@ Gather and purchase materials:
 |Foam mounting tape|[Amazon](https://www.amazon.com/Mounting-Gaffer-Powers-Double-1-inch/dp/B01LXJGLMC/ref=sr_1_7?s=industrial&ie=UTF8&qid=1534212684&sr=1-7&keywords=double+sided+foam+tape)|$11.88|1|$11.88|
 |Carbon Fiber Rod|[McMaster](https://www.mcmaster.com/2153T52)|$14.09|2|$28.18|
 
-**Total Cost: $1396.15**
+
 
 
 
@@ -114,7 +114,7 @@ Gather and purchase materials:
 
       ![Props attached](./images/Props%20Attached.png)
 
-Post Build Configurations
+**Post Build Configurations**
 
 1. Once you’ve competed assembling the quadrooter, install Ubuntu 16.04 and ROS Kinetic in the onboard microcomputer (we have only tested our code on the Ubuntu 16.04 ROS Kinetic). 
 1. Install git using sudo apt-get install git
