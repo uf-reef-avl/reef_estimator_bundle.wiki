@@ -5,7 +5,7 @@ Gather and purchase materials:
 
 | Item | Link | Cost/Unit | Qty | Total Cost |
 |------|------|-----------|-----|------------|
-|Flip32|[Amazon](https://www.amazon.com/NSHOVDKG-FLIP32-Controller-Betaflight-Quadcopter/dp/B0D8XHHJ1N)|$68.04|1|$68.04|
+|Flip32|[Hobby](https://hobbyking.com/en_us/openpilot-cc3d-revolution-revo-32bit-flight-controller-w-integrated-433mhz-oplink.html?___store=en_us|$51.23|1|$51.23|
 |S500 Quadrotor frame|[Amazon](https://www.amazon.com/Readytosky-Quadcopter-Stretch-Version-Landing/dp/B01N0AX1MZ/ref=sr_1_2?ie=UTF8&qid=1532122634&sr=8-2&keywords=S500&dpID=41MXV6qMbHL&preST=_SX300_QL70_&dpSrc=srch)|$46.99|1|$46.99|
 |Landing gear skid|[Amazon](https://www.amazon.com/Foxnovo-Universal-Landing-Multirotor-Quadcopter/dp/B00S5Z3WHU)|$7.69|1|$7.69|
 |Intel NUK microcomputer + RAM + SSD or equivalent||$656.75|1|$656.75|
